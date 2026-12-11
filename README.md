@@ -34,20 +34,6 @@ const siddhant = {
 
 I like taking an idea from a whiteboard to a deployed product fast — usually in 36 hours, sometimes less. Most of what I build sits where **solid full-stack engineering meets applied AI**.
 
----
-
-### `> experience`
-
-<!-- ✏️ Replace these rows with your real roles. Delete any you don't need. -->
-
-| Role | Where | When | What I did |
-|:--|:--|:--|:--|
-| **Software Engineer Intern** | `Company Name` | `Mon YYYY – Present` | One line on impact, e.g. *shipped X used by N users / cut latency by Y%* |
-| **Full-Stack Developer** | `Company / Startup` | `Mon YYYY – Mon YYYY` | One line on impact |
-| **Founder & Lead Engineer** | Aarogyamitra | `YYYY – Present` | Building an AI health companion end-to-end |
-| **Hackathon Competitor** | 11× winner | `YYYY – Present` | Built and pitched products under 24–48h deadlines |
-
----
 
 ### `> currently_building`
 
